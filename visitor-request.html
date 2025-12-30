@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureCo / Visitor Request</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <section id="visitor">
+        <h2>Visitor Request Form</h2>
+        <form action="submit_request.php" method="post">
+            <label for="visitor_name">Visitor Name:</label>
+            <input type="text" id="visitor_name" name="visitor_name" required>
+
+            <label for="resident_code">Resident Code or Name:</label>
+            <input type="text" id="resident_code" name="resident_code" required>
+
+            <label for="visit_date">Visit Date:</label>
+            <input type="date" id="visit_date" name="visit_date" required>
+
+            <label for="vehicle_info">Vehicle Info (if any):</label>
+            <input type="text" id="vehicle_info" name="vehicle_info">
+
+            <label for="notes">Additional Notes:</label>
+            <textarea id="notes" name="notes"></textarea>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </section>
+</body>
+</html>
